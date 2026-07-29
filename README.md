@@ -1,111 +1,169 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/Hermes-Skill-blue?style=for-the-badge" alt="Hermes Skill">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT">
-  <img src="https://img.shields.io/badge/Version-1.0.0-lightgrey?style=for-the-badge" alt="Version 1.0.0">
-</p>
+# 中国法律书籍写作 Skill
 
-<h1 align="center">📚 中国法律书籍写作方法论</h1>
+面向拟作为图书出版的中国大陆法律类长篇书稿的 Hermes/Codex Skill。覆盖学术专著、教材、法律评注和实务指南，并按书型选择不同的架构、章节和审核方法。
 
-<p align="center">
-  <strong>适用于 <a href="https://hermes-agent.nousresearch.com/">Hermes Agent</a> 的法律书籍写作 Skill</strong><br>
-  覆盖专著、教材、评注、实务指南四类法律书籍的完整写作与出版流程
-</p>
+它提供写作与质量控制流程，不是出版社、教材主管部门或法律服务机构的官方指南。
 
----
+## 主要能力
 
-## 📖 简介
+- 先区分专著、教材、评注和实务指南，不把所有书写成“大号论文”；
+- 建立全书项目卡、章节依赖和长篇写作台账；
+- 维护术语、来源、法律版本、案例隐私、权利和交叉引用；
+- 支持样章、跳章写作、多人协作和全书统稿；
+- 审核旧论文、图片、图表、模板和第三方材料的再利用状态；
+- 处理真实案例、客户材料和个人信息的匿名化与保密边界；
+- 按目标出版社或项目正式要求准备交稿；
+- 通过指定项目笔记与 Obsidian 配合，不默认扫描整个资料库。
+- 区分 Obsidian 读取与写回授权；默认不写回资料库。
 
-本 Skill 提炼了一套系统化的**中国大陆法律书籍写作方法论**，针对专著、教材、评注、实务指南四种类型，覆盖从选题立项、目录打磨、章节写作、统稿修改到出版流程的完整链路。
+## 四种书型
 
-> 姊妹 Skill：[chinese-law-paper-writing](https://github.com/VictorTran1023/law-paper-writing-skill) —— 法学 CSSCI 期刊论文写作方法论
-
-## 🎯 涵盖内容
-
-| 步骤 | 核心内容 |
+| 书型 | 组织中心 |
 |---|---|
-| **第一步：选题与定位** | 四种选题来源、5 项选题自检清单（含竞品分析和出版社匹配） |
-| **第二步：四种类型写作范式** | 专著（原创研究）、教材（体系化教学）、评注（逐条释义）、实务指南（操作手册）——各自的完整结构范式和写作要点 |
-| **第三步：目录打磨** | 目录自检 5 标准、三级标题一致性检查、初稿→细化→终稿三阶段打磨流程 |
-| **第四步：正文写作** | 全书"三级结构"模型（全书层→每章层→每节层）、章际逻辑 4 种类型（总分/递进/并列/混合）、绪论与结论的写法差异、自序/前言/后记 |
-| **第五步：参考文献管理** | 200–500+ 条文献的分章管理策略、Zotero 工作流、自我引用的处理 |
-| **第六步：写作节奏与项目管理** | 18–24 月完整时间线、阶段性目标拆解、"不要攒稿"等关键提醒 |
-| **第七步：出版流程** | 选题申报→选题会→签合同→匿名评审→三审三校→出版，申报未过的常见原因 |
+| 学术专著 | 研究问题、总体主张和学术贡献 |
+| 教材 | 学习目标、知识体系和读者能力 |
+| 法律评注 | 特定法律文本、版本和条文关系 |
+| 实务指南 | 角色、任务、流程、风险和救济 |
 
-## 🚀 安装
+教材和实务指南不必虚构一个独创学术命题。章数、字数、节数、写作顺序、周期和匿名评审都不是统一硬标准。
 
-### 方式一：Hermes Agent（推荐）
+## 硬性边界
+
+- 不编造来源、页码、案号、法条、数据、授权状态或出版社要求；
+- 作者本人写过的论文也必须核查发表合同、许可范围和披露要求；
+- 未公开客户材料、敏感个人信息和可识别案件细节不能直接进入公开书稿；
+- 未经验证的模型模板只能称为“示例底稿”，不能称为全国通用或已验证模板；
+- 工作稿允许保留 `[待核]`，最终交稿版必须完成引注、法律时效、版权、隐私和一致性审核。
+
+详细规则见 [SKILL.md](SKILL.md)。
+
+## 安装
+
+### Hermes Agent
+
+以下克隆命令以仓库地址可访问为前提；私有仓库须先为当前 Git 客户端配置相应 GitHub 读取权限。
+
+PowerShell：
+
+```powershell
+git clone https://github.com/VictorTran1023/chinese-law-book-writing-skill.git `
+  "$HOME\.hermes\skills\chinese-law-book-writing"
+```
+
+Bash：
 
 ```bash
 git clone https://github.com/VictorTran1023/chinese-law-book-writing-skill.git \
-  "$HOME/AppData/Local/hermes/skills/writing/chinese-law-book-writing"
+  ~/.hermes/skills/chinese-law-book-writing
 ```
 
-重启 Hermes 或发起新对话，Skill 会自动加载。
-
-### 方式二：OpenAI Codex CLI
+新建会话后可自然触发，或使用：
 
 ```bash
-git clone https://github.com/VictorTran1023/chinese-law-book-writing-skill.git
-cd /your/book/project
-codex exec --instructions ../chinese-law-book-writing-skill/CODEX.md "帮我评估这个专著选题……"
+hermes chat -q "/chinese-law-book-writing 帮我判断这本书应定位为专著还是教材"
 ```
 
-> **注意**：Codex CLI 主要用于编程任务，但通过 `CODEX.md` 自定义指令同样可以胜任写作指导类任务。
+参考：[Hermes Skills System](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills)、[Creating Skills](https://hermes-agent.nousresearch.com/docs/developer-guide/creating-skills)。
 
-## 💡 使用示例
+### OpenAI Codex
 
+PowerShell：
+
+```powershell
+git clone https://github.com/VictorTran1023/chinese-law-book-writing-skill.git `
+  "$HOME\.codex\skills\chinese-law-book-writing"
 ```
-请按照 chinese-law-book-writing skill 的方法，
-帮我评估"行政协议的司法审查体系研究"
-这个选题是否适合作为一本法学专著。
+
+Bash：
+
+```bash
+git clone https://github.com/VictorTran1023/chinese-law-book-writing-skill.git \
+  ~/.codex/skills/chinese-law-book-writing
 ```
 
-**典型场景**：
-- 📋 专著选题评估与竞品分析
-- 📐 目录结构搭建与自检
-- 📝 四种类型写作范式选择
-- 🔍 章际逻辑审查
-- 📚 参考文献分章管理规划
-- 📤 选题申报材料准备
+新建任务后直接要求使用 `chinese-law-book-writing`。Codex 的项目级持久指令使用 `AGENTS.md`，不是 `CODEX.md`；参见 [Custom instructions with AGENTS.md](https://developers.openai.com/codex/guides/agents-md)。
 
-## 📂 文件结构
+## 使用示例
 
+```text
+使用 chinese-law-book-writing：
+把这个项目定位为面向本科一年级的数字法学教材。
+先建立书稿项目卡、12章章节台账和学习目标，
+不要强制设置原创学术命题。
+法律资料截止日期先标待确认。
 ```
+
+还可以用于：
+
+- 将专著旧论文拆解成全书论证模块；
+- 为评注建立条文版本、关联规范和案例台账；
+- 为实务指南建立流程、风险和模板验证记录；
+- 先写出版社指定的后部样章，再回写前置章节；
+- 检查全书术语、法条版本和交叉引用；
+- 审核真实案例、客户材料和图片图表的使用条件。
+
+## 与 Obsidian 配合
+
+建议使用一个书稿项目索引，链接项目卡、目录、章节卡和七类台账：
+
+```text
+项目索引
+→ 章节卡与来源笔记
+→ 术语/法条/案例/权利台账
+→ Hermes分章起草
+→ 变更传播与全书统稿
+→ 出版交稿审核
+```
+
+Hermes只读取用户指定的项目范围，默认不写回 Vault；只有明确授权并指定目标文件后才可回写。Obsidian双链用于内部导航，最终书稿保留正式引注并删除本地路径和私人备注。
+
+## 文件结构
+
+```text
 chinese-law-book-writing-skill/
-├── SKILL.md                 # Skill 主文件（Hermes 加载入口）
-├── CODEX.md                 # Codex CLI 兼容指令文件
-├── README.md                # 本文件（GitHub 首页）
-├── LICENSE                  # MIT 许可证
-└── .gitignore
+├── SKILL.md
+├── references/
+│   ├── book-type-routing.md
+│   ├── monograph.md
+│   ├── textbook.md
+│   ├── commentary.md
+│   ├── practice-guide.md
+│   ├── longform-consistency.md
+│   ├── evidence-rights-privacy.md
+│   ├── publishing-workflow.md
+│   └── obsidian-hermes-workflow.md
+├── assets/
+│   └── templates/
+│       ├── book-project-brief.md
+│       ├── chapter-card.md
+│       ├── chapter-ledger.md
+│       ├── terminology-ledger.md
+│       ├── source-ledger.md
+│       ├── legal-validity-ledger.md
+│       ├── case-privacy-ledger.md
+│       ├── rights-ledger.md
+│       ├── cross-reference-ledger.md
+│       └── book-final-audit.md
+├── evals/
+│   └── pressure-tests.md
+├── README.md
+└── LICENSE
 ```
 
-## ⚠️ 待确定事项
+## 不适用
 
-使用本 Skill 前需自行确认：
+- CSSCI或其他法学期刊论文：使用 [chinese-law-paper-writing](https://github.com/VictorTran1023/law-paper-writing-skill)；
+- 硕士、博士等学位论文（需要独立的学位论文 Skill 或专门流程）；
+- 法律意见书、合同、诉状或具体客户法律建议；
+- 自动生成未经核验的引注、授权或真实案件细节；
+- 代替出版社审读、教材审核、版权审查或个案法律服务。
 
-| # | 待确定事项 | 说明 |
-|---|---|---|
-| 1 | **书籍类型定位** | 专著/教材/评注/实务指南的写作范式完全不同，必须在动笔前确定 |
-| 2 | **目标出版社** | 不同出版社对选题偏好、学术门槛、市场定位差异显著 |
-| 3 | **时间承诺** | 一本 15–25 万字的专著通常需要 1–2 年，需确认是否有足够的时间保障 |
-| 4 | **经费来源** | 学术专著出版可能需要出版资助（国家社科基金后期资助、学校出版基金等） |
-| 5 | **合作者安排** | 合著/主编模式下，需要提前明确分工、统稿责任和时间节点 |
+## 独立性
 
-## ⚠️ 已知风险与局限
+本 Skill 与论文写作 Skill 共享来源真实性、引用完整性和法律时效原则，但具有独立的书型路由、长篇台账、版权隐私和出版交稿流程，不依赖把论文章节结构复制到每一章。
 
-| 风险 | 严重程度 | 说明 |
-|---|---|---|
-| **非官方背书** | 🔴 高 | 本 Skill 源于个人经验提炼，不构成任何出版社的官方写作指南 |
-| **类型差异被简化** | 🟠 较高 | 四种类型的写作范式差异巨大，Skill 提供了框架但实际写作中细节远多于此 |
-| **时效性衰减** | 🟡 中 | 出版行业规范、出版社偏好可能逐年变化 |
-| **时间估算因人而异** | 🟡 中 | 给出的时间线是基于经验的粗略估算，实际耗时视作者经验、选题难度和写作习惯而定 |
+## 来源与许可
 
-## 📄 许可证
+出版与教材要求以目标出版社、项目合同和主管部门现行规定为准。Skill仅提供作者侧准备和审核框架。
 
 MIT License © 2025 VictorTran1023
-
----
-
-<p align="center">
-  <sub>此 Skill 在 <a href="https://github.com/VictorTran1023/law-paper-writing-skill">chinese-law-paper-writing</a> 基础上针对法律书籍写作做了专门化改造。</sub>
-</p>
