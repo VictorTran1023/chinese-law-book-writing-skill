@@ -86,6 +86,8 @@ POSITION → ARCHITECT → RESEARCH → CHAPTER → INTEGRATE → AUDIT → PUBL
 
 最终稿中的来源性主张只能由 `VERIFIED` 资料支持。公开裁判文书也不意味着应保留全部个人信息；仅替换姓名而保留独特事实组合，仍可能产生重新识别风险。
 
+`assets/templates/` 中的文件是可复用 Skill 安装目录内的母版，不在该目录填写或修改。只有用户明确授权后，才能在其指定的私有项目工作区实例化副本；未获写回授权时，仅输出创建说明或补丁。案例与隐私台账、权利台账属于内部受限记录：最小化直接标识符，授权凭证尽量只保留安全存储位置的引用，不得进入公开仓库或出版交付包。
+
 ## 快速安装
 
 以下克隆命令以仓库地址可访问为前提；私有仓库须先为当前 Git 客户端配置相应读取权限。
@@ -180,6 +182,8 @@ Codex 中可直接粘贴：
 
 | 记录 | 何时使用 |
 |---|---|
+| [章节台账](assets/templates/chapter-ledger.md) | 两章以上或多人协作时记录章节目的、依赖、状态和开放问题 |
+| [术语台账](assets/templates/terminology-ledger.md) | 两章以上或多人协作时统一术语、定义和禁用变体 |
 | [来源台账](assets/templates/source-ledger.md) | 记录来源身份、精确定位、用途和核验状态 |
 | [法律时效台账](assets/templates/legal-validity-ledger.md) | 记录规范版本、效力、适用时间和受影响章节 |
 | [案例与隐私台账](assets/templates/case-privacy-ledger.md) | 记录使用必要性、授权、匿名化和重识别风险 |

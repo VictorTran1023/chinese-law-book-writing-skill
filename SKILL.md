@@ -54,6 +54,10 @@ description: Use when the user is planning, drafting, revising, or auditing a Ch
 
 出版社、合同、教材管理或项目申报的明确要求优先于一般经验。不得把章数、字数、节数、写作周期、样章数量、匿名评审或文件工具写成所有项目的硬标准。
 
+## 实例化模板与写回边界
+
+`assets/templates/` 是安装的可复用 Skill 检出目录中的母版，不填写、不修改，也不将项目数据写入其中。只有用户明确授权私有项目工作区及目标文件后，才能复制母版并在副本中记录项目内容；未获写回授权时，只输出创建步骤或待用户确认的补丁。
+
 ## 执行七项硬门禁
 
 | 门禁 | 通过条件 | 未通过时 |
@@ -109,6 +113,8 @@ description: Use when the user is planning, drafting, revising, or auditing a Ch
 - [rights-ledger.md](assets/templates/rights-ledger.md)：旧稿、图片、图表、模板和许可；
 - [cross-reference-ledger.md](assets/templates/cross-reference-ledger.md)：章际引用与编号变更。
 
+案例与隐私台账、权利台账是内部受限记录：最小化直接标识符，授权证据优先记录安全存储位置的引用而非复制凭证。将其保存在获授权的私有项目工作区，并从公开仓库和出版交付包中排除。
+
 ## 起草章节
 
 章节结构服从书型和本章功能：
@@ -147,6 +153,7 @@ description: Use when the user is planning, drafting, revising, or auditing a Ch
 - 说明法律与事实资料截止日期；
 - 符合目标出版社或项目的正式交稿要求；
 - 不把未经安排的外部评审描述为既定出版流程。
+- 不含内部案例与隐私台账、权利台账或其安全证据引用。
 
 使用 [book-final-audit.md](assets/templates/book-final-audit.md) 完成终检。
 
